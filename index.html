@@ -3,119 +3,146 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10233e">
-  <meta name="description" content="Ein persönlicher Bericht über die Gründung eines Reinigungsbetriebs in Nürnberg.">
-  <title>Auf eigene Rechnung · Schreibatelier</title>
+  <meta name="theme-color" content="#111f36">
+  <meta name="description" content="Auf eigene Rechnung. Eine persönliche Geschichte über den Aufbau eines Reinigungsbetriebs in Nürnberg.">
+  <title>Schreibatelier · Bücher</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="style.css">
   <script defer src="app.js"></script>
 </head>
 <body id="oben">
-  <a class="skip" href="#buch">Zum Buchtext</a>
-  <header class="site-header">
-    <div class="shell header-inner">
+  <a class="skip" href="#manuskript">Zum Buchtext</a>
+  <header class="masthead">
+    <div class="page masthead-inner">
       <a class="brand" href="#oben">Schreibatelier</a>
-      <a class="header-link" href="#inhalt">Kapitelübersicht</a>
+      <nav aria-label="Hauptnavigation">
+        <a href="#buecher">Bücher</a>
+        <a href="#kapitel">Inhalt</a>
+      </nav>
     </div>
-    <div class="progress" aria-hidden="true"><div id="reading-progress"></div></div>
+    <div id="reading-progress" aria-hidden="true"></div>
   </header>
 
   <main>
-    <section class="hero" aria-labelledby="book-title">
-      <div class="shell hero-inner">
-        <p class="eyebrow">Buchentwurf</p>
-        <h1 id="book-title">Auf eigene<br>Rechnung</h1>
-        <p class="subtitle">Mein Weg vom Angular-Entwickler zum Einzelunternehmer in der Gebäudereinigung.</p>
-        <a class="start" href="#anfang">Buch lesen <span aria-hidden="true">↓</span></a>
-      </div>
+    <section class="page library" id="buecher" aria-labelledby="library-title">
+      <h1 id="library-title">Bücher</h1>
+      <ul class="book-list">
+        <li class="book-entry">
+          <div class="cover" aria-hidden="true">
+            <div class="cover-inner">
+              <span>Schreibatelier</span>
+              <span class="cover-title">Auf eigene<br>Rechnung</span>
+              <span class="cover-subtitle">Vom Entwickler zum Gebäudereiniger</span>
+            </div>
+          </div>
+          <div class="book-details">
+            <h2>Auf eigene Rechnung</h2>
+            <p>Ich bin Vater von drei Kindern, als ich meinen Job als Angular-Entwickler verliere. In Nürnberg melde ich ein Gewerbe an und fange in einer Branche von vorn an, die ich gut kenne. Mein erster Kunde gibt mir eine Chance. Wie knapp mein erster Preis kalkuliert ist, merke ich, als ich einen Mitarbeiter einstellen muss.</p>
+            <div class="book-meta"><span>Buchentwurf</span><span>7 Kapitel</span></div>
+            <a class="read-button" href="#anfang">Buch lesen <span aria-hidden="true">↓</span></a>
+          </div>
+        </li>
+      </ul>
     </section>
 
-    <div class="shell reading-layout">
-      <aside class="contents" id="inhalt">
-        <nav aria-labelledby="contents-title">
-          <h2 id="contents-title">Inhalt</h2>
-          <ol>
-            <li><a href="#anfang">Zurück in die Gebäudereinigung</a></li>
-            <li><a href="#gruendung">Die Gründung in Nürnberg</a></li>
-            <li><a href="#ferienwohnungen">Mein erster Auftrag</a></li>
-            <li><a href="#preise">Was meine Arbeit kostet</a></li>
-            <li><a href="#team">Als ich ein Team brauchte</a></li>
-            <li><a href="#qualitaet">Die ersten drei Sekunden</a></li>
-            <li><a href="#reklamation">Wenn ein Gast sich beschwert</a></li>
-          </ol>
-        </nav>
-      </aside>
+    <div class="reading">
+      <div class="page reader-layout">
+        <aside class="contents" id="kapitel">
+          <nav aria-labelledby="contents-title">
+            <h2 id="contents-title">Inhalt</h2>
+            <ol>
+              <li><a href="#anfang">Wieder bei der Reinigung</a></li>
+              <li><a href="#gruendung">Ein Gewerbe und viele offene Fragen</a></li>
+              <li><a href="#ferienwohnungen">Ich griff zum Hörer</a></li>
+              <li><a href="#preise">Zwei Jahre zum alten Preis</a></li>
+              <li><a href="#team">Wenn andere für mich arbeiten</a></li>
+              <li><a href="#qualitaet">Die ersten drei Sekunden</a></li>
+              <li><a href="#reklamation">Der Wasserkocher</a></li>
+            </ol>
+          </nav>
+        </aside>
 
-      <article id="buch" aria-label="Auf eigene Rechnung">
-        <section id="anfang" class="chapter">
-          <p class="eyebrow">Kapitel 1</p>
-          <h2>Zurück in die Gebäudereinigung</h2>
-          <p>Seit Jahren wollte ich ein Buch schreiben. Jetzt schreibe ich darüber, wie ich selbständig wurde. Der Anfang dieser Geschichte liegt an einem Schreibtisch. Ich war Angular-Frontend-Entwickler. Automatisierung und KI veränderten meine Arbeit, und ich verlor meinen Arbeitsplatz. Ich bin verheiratet und Vater von drei Kindern. Nach dem Jobverlust musste ich überlegen, wovon wir leben würden. Die Selbständigkeit entstand aus der Not heraus.</p>
-          <p>Die Gebäudereinigung kannte ich bereits. Acht Jahre zuvor hatte ich in der Branche gearbeitet, zuerst als Objektleiter und später als Bezirksleiter. Ich wusste, wie der Alltag in der Unterhaltsreinigung aussehen kann. Den Stress von damals hatte ich noch gut in Erinnerung. Deshalb wollte ich mit einem anderen Angebot anfangen.</p>
-          <p>Mein Plan war, Dächer, Fassaden und Steinflächen zu reinigen. Die Reinigung von Photovoltaikanlagen gehörte ebenfalls zum Angebot. Später kamen Glas- und Fensterreinigung dazu. Schon drei Monate nach der Gewerbeanmeldung merkte ich, dass ich in diesen Bereichen zu wenig Nachfrage fand. Ich nahm Unterhaltsreinigung ins Angebot auf und suchte nach Aufträgen. Gleichzeitig hielt ich weiter Ausschau nach einer anderen Möglichkeit in der Branche.</p>
-          <p>Aus dem Wechsel entstand schließlich ein gemischter Betrieb. Neben Ferienwohnungen reinigte ich ein Tanzstudio, drei Privathäuser, eine psychotherapeutische Praxis und ein Büroobjekt mit 17 Büroräumen.</p>
-        </section>
+        <article aria-label="Auf eigene Rechnung" id="manuskript">
+          <section class="chapter" id="anfang">
+            <p class="chapter-no">Kapitel 1</p>
+            <h2>Wieder bei der Reinigung</h2>
+            <p>Ich hatte mir schon seit Jahren vorgenommen, irgendwann ein Buch zu schreiben. Dass ich ausgerechnet darüber schreiben würde, wie ich wieder in der Gebäudereinigung landete, hätte ich mir früher kaum vorgestellt.</p>
+            <p>Ich arbeitete als Frontend-Entwickler mit Angular. Mit Automatisierung und KI veränderte sich die Arbeit, und ich verlor meinen Arbeitsplatz. Ich war verheiratet und hatte drei Kinder. Was ich beruflich als Nächstes machen wollte, war auf einmal eine sehr konkrete Frage. Ich musste davon leben können. So kam ich zur Selbständigkeit. Aus der Not heraus.</p>
+            <p>Acht Jahre zuvor hatte ich in der Gebäudereinigung gearbeitet, erst als Objektleiter und dann als Bezirksleiter. Ich kannte den Stress der Unterhaltsreinigung aus beiden Rollen. Der Gedanke, wieder in die Branche zu gehen, lag nahe. Aber wenn ich schon auf eigene Rechnung anfing, wollte ich mir aussuchen, welche Arbeit ich anbot.</p>
+            <p>Ich stellte mir einen Betrieb vor, der Dächer, Fassaden und Steinflächen reinigt. Photovoltaikanlagen nahm ich auch ins Angebot auf, später Glas und Fenster. Das übliche Reinigen von Büros und anderen Gewerbeflächen wollte ich mir zunächst sparen.</p>
+            <p>Nach drei Monaten war klar, dass ich mit dem Angebot zu wenig Aufträge fand. Ob es anderswo besser funktioniert hätte, wusste ich nicht. Für mich zählte, wie viel Nachfrage ich mit meinem neuen Betrieb tatsächlich erreichte. Also suchte ich jetzt auch nach Aufträgen in der Unterhaltsreinigung.</p>
+            <p>Mit der Zeit reinigte ich ein Tanzstudio, drei Privathäuser, eine psychotherapeutische Praxis und ein Büroobjekt mit siebzehn Büroräumen. Es war schon bemerkenswert, wie schnell die Arbeit, die ich am Anfang hatte vermeiden wollen, zu meinem Alltag gehörte. Ich suchte trotzdem weiter. Dabei landete ich eines Tages auf Google Maps und schaute mir Ferienunterkünfte an.</p>
+          </section>
 
-        <section id="gruendung" class="chapter">
-          <p class="eyebrow">Kapitel 2</p>
-          <h2>Die Gründung in Nürnberg</h2>
-          <p>Mein Gewerbe als Gebäudereiniger meldete ich in Nürnberg an. Danach kümmerte ich mich zuerst um die Betriebshaftpflichtversicherung. Ich arbeite in fremden Wohnungen und Büros und bekomme dafür auch Kundenschlüssel. Wichtig war mir, dass ein Schlüsselverlust mitversichert war und die Deckungssumme zu den Objekten passte, in denen ich arbeitete. Bei der Auswahl gab mir ein Versicherer, dessen Namen ich schon kannte, ein besseres Gefühl.</p>
-          <p>Einen Steuerberater zu finden, hatte ich mir leichter vorgestellt. Von vielen Kanzleien kam die Antwort, dass sie keine Kapazität für neue Mandanten hätten. Bei manchen sollte schon das Erstgespräch 300 Euro kosten. Da fühlte ich mich ehrlich gesagt verarscht. Ich wollte erst einmal wissen, ob die Kanzlei mich überhaupt betreuen konnte.</p>
-          <p>Mit etwas Glück bekam ich schließlich eine Antwort auf eine meiner E-Mails und einen kurzen Termin per Videoanruf. Der Steuerberater erklärte mir, dass die monatlichen Kosten davon abhingen, wie viele Rechnungen und andere Belege ich einreichte. Außerdem nannte er mir einen Stundensatz von 120 Euro. Er übernahm meine Lohnabrechnungen und erfasste die Einnahmen und Ausgaben. Jeden Monat bekam ich eine Auswertung aus der Finanzbuchhaltung, in der diese Zahlen standen.</p>
-        </section>
+          <section class="chapter" id="gruendung">
+            <p class="chapter-no">Kapitel 2</p>
+            <h2>Ein Gewerbe und viele offene Fragen</h2>
+            <p>Mein Gewerbe meldete ich in Nürnberg an. Danach kümmerte ich mich zuerst um die Betriebshaftpflicht. Bei der Auswahl dachte ich an einen ganz konkreten Gegenstand: den Schlüssel zu einer fremden Wohnung. Solange man ihn in der Tasche hat, denkt man kaum darüber nach. Wenn er weg ist, will man wissen, ob der Verlust überhaupt versichert ist und bis zu welcher Summe. Genau das war mir bei der Auswahl wichtig. Am Ende fühlte ich mich bei einem Versicherer wohler, dessen Namen ich schon kannte.</p>
+            <p>Beim Steuerberater hatte ich gedacht, dass ich ein paar Kanzleien anschreibe und dann einen Termin mache. Stattdessen hörte ich immer wieder, dass keine Kapazität für neue Mandanten da sei. In manchen Kanzleien hätte allein das Erstgespräch 300 Euro gekostet. Ich wollte erst einmal wissen, ob sie mich überhaupt betreuen würden. Für dieses erste Gespräch schon so viel zu zahlen, fühlte sich für mich ehrlich gesagt an, als wollte man mich verarschen.</p>
+            <p>Irgendwann kam auf eine meiner E-Mails doch eine Antwort. Ich bekam einen kurzen Termin per Videoanruf. Der Steuerberater erklärte mir, dass die laufenden Kosten davon abhingen, wie viele Rechnungen und Belege ich im Monat abgab. Außerdem nannte er mir einen Stundensatz von 120 Euro. So wusste ich wenigstens, wie er abrechnete, bevor wir mit der Arbeit anfingen.</p>
+            <p>Später übernahm er die Lohnabrechnungen und erfasste meine Einnahmen und Ausgaben. Jeden Monat bekam ich eine Auswertung aus der Finanzbuchhaltung. Darin stand, was eingegangen und was abgeflossen war. Zwischen Angeboten, Reinigungen und der Suche nach Mitarbeitenden hatte ich damit einmal im Monat die Zahlen meines Betriebs auf einen Blick.</p>
+          </section>
 
-        <section id="ferienwohnungen" class="chapter">
-          <p class="eyebrow">Kapitel 3</p>
-          <h2>Mein erster Auftrag</h2>
-          <p>Bei meiner Suche auf Google Maps stieß ich auf Airbnb-Unterkünfte. Der Gedanke gefiel mir. Statt der Gewerbeflächen, die ich aus meiner früheren Arbeit kannte, stellte ich mir schöne, moderne Wohnungen vor. Ich nahm den Hörer in die Hand und rief einfach an. Am Telefon bat man mich, eine E-Mail zu schicken. Das machte ich sofort.</p>
-          <p>Ich schrieb die E-Mail einfach und persönlich. Bei der Kundensuche kann man sich schnell zu viele Gedanken darüber machen, wie man wirken soll. Mir liegt es, mich so vorzustellen, wie ich bin. Mit meiner Persönlichkeit kann ich Menschen am besten überzeugen.</p>
-          <p>Kurz darauf bekam ich eine Antwort. Ob ich in der nächsten Woche Zeit für ein persönliches Treffen hätte? Beim Gespräch wollte der Kunde vor allem wissen, ob er mir seine Unterkunft anvertrauen konnte. Ich hatte das Gefühl, ihm vermitteln zu können, dass sie bei mir in sicheren Händen war. Noch beim selben Treffen sagte er mir, dass ich den Auftrag bekomme.</p>
-          <p>Wir vereinbarten eine Probereinigung. Nach rund dreißig Minuten war ich fertig. Ich hatte den Eindruck, dass der Kunde gleich sah, dass ich mein Handwerk beherrschte und zielstrebig arbeitete. Bei einem normalen Gästewechsel bezog ich die Betten frisch, reinigte Bad und Küche, wischte die Oberflächen ab und säuberte die Böden. Wenn die nächsten Gäste ankamen, sollte die Wohnung bezugsfertig sein.</p>
-        </section>
+          <section class="chapter" id="ferienwohnungen">
+            <p class="chapter-no">Kapitel 3</p>
+            <h2>Ich griff zum Hörer</h2>
+            <p>Was mir an den Ferienwohnungen auf Google Maps gefiel, war erst einmal ganz einfach. Ich stellte mir schöne, moderne Wohnungen vor. Eine Küche, ein Badezimmer, frisch bezogene Betten. Eine Wohnung, in die kurz darauf jemand mit seinem Koffer hineinkommt. Mit den großen Gewerbeflächen, die ich aus meiner früheren Zeit kannte, hatte das für mich wenig zu tun.</p>
+            <p>Ich nahm den Hörer in die Hand und rief an. Man bat mich, eine E-Mail zu schicken. Also setzte ich mich gleich hin und schrieb sie. Die Nachricht war schlicht und persönlich. Ich glaube, viele Selbständige machen sich bei so etwas mehr Gedanken, als nötig wären. Mir hilft es, mich in einer Nachricht so vorzustellen, wie ich es auch im Gespräch tun würde. Ich kann Menschen mit meiner Persönlichkeit überzeugen. Die kommt am ehesten rüber, wenn ich einfach so auftrete, wie ich bin.</p>
+            <p>Die E-Mail allein brachte mich noch in keine Wohnung. Ich kannte den Kunden bis dahin nur vom Telefon und wusste wenig darüber, worauf es ihm bei der Reinigung ankam. Für mich ging es um einen Auftrag. Wie er entscheiden würde, konnte ich zu diesem Zeitpunkt noch gar nicht wissen.</p>
+            <p>Kurz darauf kam die Antwort. Ob ich in der nächsten Woche Zeit für ein persönliches Treffen hätte? Beim Treffen hatte ich den Eindruck, dass er vor allem wissen wollte, ob er mir vertrauen konnte. Er musste mir schließlich Zugang zu seiner Unterkunft geben und sich darauf verlassen können, dass sie für die Gäste fertig war. Im Gespräch konnte ich ihm das Gefühl geben, dass er bei mir in sicheren Händen war. Noch bei dem Treffen sagte er mir, dass ich den Auftrag bekomme.</p>
+            <p>Wir vereinbarten eine Probereinigung. Nach ungefähr einer halben Stunde war ich fertig. Jetzt konnte er selbst sehen, wie ich arbeite. Ich hatte das Gefühl, dass er gleich merkte, dass ich mein Handwerk kann und ziemlich zielstrebig an die Sache gehe.</p>
+            <p>Beim Gästewechsel bezog ich die Betten, machte Badezimmer und Küche sauber, wischte die Oberflächen ab und reinigte die Böden. Hinterher sollte die Wohnung wieder so aussehen, als hätte noch niemand darin übernachtet. Das klingt nach einer überschaubaren Liste. Wie viel an den kleinen Dingen hängt, wurde mir später besonders deutlich, als ich die Arbeiten an andere abgab.</p>
+          </section>
 
-        <section id="preise" class="chapter">
-          <p class="eyebrow">Kapitel 4</p>
-          <h2>Was meine Arbeit kostet</h2>
-          <p>Den Preis für meinen ersten Auftrag setzte ich nach Gefühl fest. Ich konnte mir damals nicht vorstellen, wie schnell ich wachsen und Mitarbeitende brauchen würde. Als ich die Aufträge nicht mehr allein ausführen konnte, sprang meine Frau oft ein. Ohne ihre Unterstützung hätte ich diese Zeit nicht geschafft. Schließlich musste ich meinen ersten Mitarbeiter einstellen. Da merkte ich, dass der Preis zu niedrig war.</p>
-          <p>Mit dem Kunden hatte ich einen Vertrag über zwei Jahre vereinbart. Ich arbeitete bis zum Ablauf zum ursprünglichen Preis weiter und erhöhte ihn erst danach. Eine Entscheidung, die ich beim Start nach Gefühl getroffen hatte, wirkte sich dadurch zwei Jahre lang auf meinen Betrieb aus.</p>
-          <p>Wenn ich einem Mitarbeiter 15 Euro brutto pro Stunde zahle, liegen meine Kosten als Arbeitgeber höher. Dazu kommen Fahrten zu den Wohnungen, Versicherungen und andere laufende Ausgaben. Von meinen Einnahmen musste ich auch leben, Steuern bezahlen und den Steuerberater bezahlen. Eine Rücklage für den Betrieb konnte ich in dieser Zeit kaum aufbauen. Erst beim Wachsen merkte ich, wie wenig Luft mir der erste Preis dafür ließ.</p>
-          <p>Bei der nächsten Kalkulation schrieb ich meine monatlichen Betriebskosten zusammen. Mein Kunde hatte mir für seine 20 Apartments eine Auslastung von 70 Prozent genannt. Für meinen Preis schaute ich auf die Reinigungsstunden. Je nach Monat fielen 120 bis 180 Stunden an. Im November und Dezember waren es bis zu 240 Stunden pro Monat. Für meinen festen Satz legte ich 120 abrechenbare Stunden zugrunde. So richtete sich der Preis nach einem Monat mit weniger Arbeit.</p>
-          <p>Ich teilte die angesetzten Monatskosten durch 120 und schlug auf den Betrag pro Stunde 25 Prozent auf. Das ergab meinen Netto-Stundensatz. Die Umsatzsteuer behandelte ich getrennt. Wenn ich 19 Prozent Umsatzsteuer berechne, kommen sie auf der Rechnung zum Nettopreis hinzu. Soweit ich Vorsteuer abziehen darf, verrechne ich sie mit der Umsatzsteuer. Den verbleibenden Zahlbetrag führe ich ans Finanzamt ab.</p>
-          <p class="source-note">Steuerliche Grundlagen: <a href="https://www.gesetze-im-internet.de/ustg_1980/__12.html">Steuersätze</a>, <a href="https://www.gesetze-im-internet.de/ustg_1980/__15.html">Vorsteuerabzug</a>, <a href="https://www.gesetze-im-internet.de/ustg_1980/__18.html">Besteuerungsverfahren</a> und <a href="https://www.gesetze-im-internet.de/ustg_1980/__13b.html">Sonderfälle bei Gebäudereinigung</a>.</p>
-        </section>
+          <section class="chapter" id="preise">
+            <p class="chapter-no">Kapitel 4</p>
+            <h2>Zwei Jahre zum alten Preis</h2>
+            <p>Meinen ersten Preis setzte ich nach Gefühl fest. Ich wusste, wie man eine Ferienwohnung putzt. Ich hatte keine Vorstellung davon, wie schnell ich so viele davon haben würde, dass ich mit dem Putzen selbst nicht mehr hinterherkam.</p>
+            <p>Meine Frau half mir in dieser Zeit viel. Ohne sie hätte ich es nicht geschafft. Irgendwann reichte auch das nicht mehr, und ich musste meinen ersten Mitarbeiter einstellen. Da sah ich denselben Auftrag plötzlich von einer anderen Seite. Wenn jemand anderes die Wohnung reinigte, musste ich von dem Betrag, den der Kunde mir zahlte, auch diesen Menschen bezahlen. Genau dafür war in meinem ersten Preis zu wenig Platz.</p>
+            <p>Wenn ich die Arbeit selbst erledigte, konnte ich einen zu niedrigen Preis eine Zeit lang mit meiner eigenen Zeit auffangen. Ich ging zur Wohnung, reinigte sie und machte mit dem nächsten Auftrag weiter. Mit einem Mitarbeiter stand am Ende des Monats eine Lohnabrechnung an. Da war der Preis, den ich mit dem Kunden ausgemacht hatte, genauso fest wie vorher. Die Rechnung auf meiner Seite sah inzwischen ganz anders aus.</p>
+            <p>Unser Vertrag lief zwei Jahre. Ich arbeitete die vollen zwei Jahre zum vereinbarten Preis weiter und erhöhte ihn erst danach. Das war eine lange Zeit für eine Zahl, über die ich am Anfang kaum nachgedacht hatte.</p>
+            <p>Wenn ich einem Mitarbeiter 15 Euro brutto pro Stunde zahle, kostet mich die Stunde als Arbeitgeber mehr. Dazu kommen die Fahrten zu den Wohnungen, Versicherungen und andere feste Ausgaben. Der Steuerberater musste bezahlt werden, die Steuern ebenfalls. Und von dem, was übrig blieb, musste ich leben. Für den Betrieb einen Puffer aufzubauen war in dieser Phase kaum möglich. Das Geld, das ich dafür gern liegen gelassen hätte, brauchte ich schon an anderer Stelle.</p>
+            <p>Für neue Aufträge fing ich deshalb bei den Ausgaben an. Ich schrieb zusammen, was mich der Betrieb im Monat kostete. Mein Kunde hatte mir für zwanzig Apartments eine Auslastung von siebzig Prozent genannt. Für meinen Preis brauchte ich vor allem eine Vorstellung davon, wie viele Stunden Reinigung ich abrechnen konnte. Je nach Monat waren es zwischen 120 und 180 Stunden. Im November und Dezember kamen wir auf bis zu 240.</p>
+            <p>Die Auslastung war für mich der Einstieg in die Rechnung. Eine belegte Wohnung muss aber nicht jeden Morgen gereinigt werden. Entscheidend für unsere Arbeit ist, wann Gäste abreisen und wann die Wohnung wieder fertig sein muss. In einem Monat kann es daher ganz anders aussehen als im nächsten. Hätte ich meine festen Ausgaben auf 240 Stunden verteilt, wäre mein Preis pro Stunde auf dem Papier niedriger geworden. In einem Monat mit 120 Stunden hätte ich dann nur halb so viele Stunden gehabt, um diese Ausgaben zu decken.</p>
+            <p>Ich rechnete mit 120 Stunden. Die Monatskosten teilte ich durch diese Zahl, auf den Betrag pro Stunde schlug ich 25 Prozent auf. Das war der Netto-Stundensatz, mit dem ich weiterarbeitete. In einem guten Monat konnten es deutlich mehr Stunden werden. Beim Festlegen des Preises wollte ich mich auf diese Monate nicht verlassen.</p>
+            <p>Die Umsatzsteuer hielt ich in der Rechnung getrennt. Wenn bei einem Auftrag 19 Prozent Umsatzsteuer dazukommen, kann ich diesen Betrag nicht wie meinen eigenen Verdienst behandeln. Soweit ich Vorsteuer abziehen darf, verrechne ich sie mit der Umsatzsteuer. Was danach noch zu zahlen ist, geht ans Finanzamt.</p>
+            <p class="source-note">Zum Nachlesen im Umsatzsteuergesetz <a href="https://www.gesetze-im-internet.de/ustg_1980/__12.html">Steuersätze</a>, <a href="https://www.gesetze-im-internet.de/ustg_1980/__15.html">Vorsteuerabzug</a>, <a href="https://www.gesetze-im-internet.de/ustg_1980/__18.html">Besteuerungsverfahren</a> und <a href="https://www.gesetze-im-internet.de/ustg_1980/__13b.html">Sonderfälle bei Gebäudereinigung</a>.</p>
+          </section>
 
-        <section id="team" class="chapter">
-          <p class="eyebrow">Kapitel 5</p>
-          <h2>Als ich ein Team brauchte</h2>
-          <p>Mitarbeitende zu finden, war im Raum Nürnberg für mich alles andere als leicht. Bei meiner Suche hatte ich den Eindruck, dass für viele 15 Euro brutto pro Stunde zu wenig waren. Ich konnte das verstehen. Gleichzeitig musste ich schauen, welchen Lohn ich mit den Preisen meiner Aufträge bezahlen konnte. Am besten funktionierte die Suche über Kleinanzeigen und Facebook.</p>
-          <p>In meinen ersten Einstellungsgesprächen fragte ich auch nach dem Privatleben. Aus den Antworten machte ich mir ein Bild davon, wie ich die finanzielle Situation der Person einschätzte und welche Bedeutung der Job für sie hatte. Menschlichkeit und ein gutes Herz waren mir beim Kennenlernen besonders wichtig. Ich vertraue dabei auf mein Bauchgefühl. Für mich spielt auch eine Rolle, wie mir jemand im persönlichen Gespräch begegnet und mich ansieht.</p>
-          <p>Bei der Arbeit wurde mir klar, was ich zusätzlich brauchte. Jemand kann zuverlässig zum Einsatz kommen und trotzdem Stellen übersehen, die mir auffallen. Auch Dinge, die ich bei der Einarbeitung erklärt hatte, wurden im Alltag manchmal wieder vergessen. Ich konnte zeigen, wo ein Kissen hingehört und worauf ich beim letzten Rundgang achte. Den eigenen Blick für Sauberkeit und Ordnung zu entwickeln, fiel manchen schwer. Selbst wenn jemand lernen wollte, dauerte es meiner Erfahrung nach mehrere Monate, bis solche Details einigermaßen sicher erkannt wurden.</p>
-        </section>
+          <section class="chapter" id="team">
+            <p class="chapter-no">Kapitel 5</p>
+            <h2>Wenn andere für mich arbeiten</h2>
+            <p>Im Raum Nürnberg Mitarbeitende zu finden, war alles andere als leicht. Bei meiner Suche hatte ich oft den Eindruck, dass 15 Euro brutto pro Stunde für viele zu wenig waren. Ich konnte sie verstehen. Ich musste gleichzeitig selbst erst lernen, wie ich einen Auftrag kalkuliere, damit ich den Lohn zuverlässig zahlen kann. Am besten kam ich über Kleinanzeigen und Facebook mit Leuten ins Gespräch.</p>
+            <p>Am Anfang wollte ich beim Kennenlernen wissen, welche Bedeutung die Stelle für jemanden hatte. Ich fragte dabei auch nach dem Privatleben und versuchte, mir aus den Antworten ein Bild von seiner finanziellen Situation zu machen. Was mir persönlich am meisten bedeutete, war, wie mir jemand im Gespräch gegenübertrat. Ich sage manchmal, dass man einem Menschen in die Augen schaut und ein Gefühl dafür bekommt, wen man vor sich hat. Menschlichkeit und ein gutes Herz waren mir dabei wichtig und sind es bis heute.</p>
+            <p>Wie jemand putzt, zeigt sich dann erst bei der Arbeit. Da können sich zwei Leute dieselbe fertige Wohnung ansehen. Für den einen ist alles erledigt. Der andere sieht auf dem Weg zur Tür noch das Kissen, das einfach aufs Sofa geworfen wurde. Wenn ich selbst gearbeitet hatte, fiel mir so etwas nebenbei auf. Als andere für mich putzten, musste ich erst erklären, warum ich deswegen noch einmal umdrehe.</p>
+            <p>Ich konnte zeigen, wie ich mir die Wohnung am Ende vorstelle. Trotzdem wurden auch Dinge vergessen, die wir bei der Einarbeitung schon besprochen hatten. Selbst wenn jemand lernen will, dauert es aus meiner Erfahrung oft mehrere Monate, bis er selbst bemerkt, was noch fehlt. Und manche tun sich weiterhin schwer damit. Pünktlich da zu sein ist für mich wichtig. In einer Ferienwohnung brauche ich zusätzlich jemanden, der ein Auge für Sauberkeit und Ordnung hat.</p>
+          </section>
 
-        <section id="qualitaet" class="chapter">
-          <p class="eyebrow">Kapitel 6</p>
-          <h2>Die ersten drei Sekunden</h2>
-          <p>Ein Kissen, das schief auf dem Sofa liegt, ist eine Kleinigkeit. Trotzdem lege ich es ordentlich hin. So etwas kann einem Gast auffallen, noch bevor er seinen Koffer abgestellt hat.</p>
-          <p>Ich nenne das die ersten drei Sekunden. Betritt ein Gast die Wohnung und fühlt sich gleich wohl, schaut er meiner Erfahrung nach weniger kritisch auf einzelne Details. Fällt ihm gleich an der Tür etwas auf, das nach Nachlässigkeit aussieht, schaut er genauer hin. Dann kann aus einem schiefen Kissen schnell der Eindruck werden, dass auch an anderen Stellen unsauber gearbeitet wurde. Wenn ich eine Wohnung kontrolliere, versuche ich, sie so zu sehen wie jemand, der gerade zum ersten Mal hereinkommt.</p>
-          <p>Wenn mein Alltag es zulässt, gehe ich nach der Reinigung selbst durch das Apartment und gebe es für die nächsten Gäste frei. Wenn ich keine Zeit habe, lasse ich mir das Video meiner Mitarbeitenden schicken und sehe es mir an. Solche Videos machen wir nach jeder Reinigung, auch wenn ich selbst vor Ort bin. So kann ich meinem Kunden bei Bedarf zeigen, wie wir die Wohnung hinterlassen haben.</p>
-        </section>
+          <section class="chapter" id="qualitaet">
+            <p class="chapter-no">Kapitel 6</p>
+            <h2>Die ersten drei Sekunden</h2>
+            <p>Die Wohnungstür geht auf. Der Gast bleibt vielleicht noch mit dem Koffer in der Hand stehen. Von dort aus kann er das Sofa sehen. Wenn das Kissen schief daliegt, kostet es mich im Vorbeigehen einen Handgriff, das zu richten. Für den Gast kann es das Erste sein, was er von der Arbeit in der Wohnung mitbekommt.</p>
+            <p>Ich denke bei der Kontrolle oft an diese ersten drei Sekunden. Wer hereinkommt und sich gleich wohlfühlt, schaut meiner Erfahrung nach weniger kritisch auf jedes Detail. Fällt jemandem sofort etwas auf, kann er anfangen, die restliche Wohnung mit anderen Augen zu betrachten. Dann geht der Blick vom Sofa zum Tisch und vom Tisch in die Küche. So viel kann an einer Sache hängen, die für sich genommen kaum der Rede wert ist.</p>
+            <p>Wenn man während der Reinigung lange in einer Wohnung war, kennt man jeden Weg vom Bad zur Küche und vom Sofa zur Tür. Beim letzten Blick versuche ich, den gewohnten Ablauf kurz zu vergessen. Ich will sehen, was jemand sieht, der zum ersten Mal da ist. Das kann etwas so Einfaches sein wie der Zustand der Kissen oder die Frage, ob die Küche auf den ersten Blick ordentlich wirkt.</p>
+            <p>Wenn ich es zeitlich schaffe, gehe ich nach der Reinigung selbst ins Apartment und gebe es frei. Wenn ich es nicht schaffe, lasse ich mir das Video meiner Mitarbeitenden schicken und sehe es mir an. Ein Video machen wir sowieso nach jeder Reinigung, auch wenn ich selbst vor Ort war. Ich kann dem Kunden damit bei Bedarf zeigen, wie die Wohnung aussah, als wir fertig waren.</p>
+            <p>Beim Filmen gehen wir auch an die Elektrogeräte. Eine geschlossene Mikrowellentür sagt wenig darüber aus, ob innen noch etwas klebt. Deshalb öffnen wir beim Rundgang die Mikrowelle und den Kühlschrank und zeigen auch das Innere. Das hat uns bei Reklamationen schon oft geholfen.</p>
+          </section>
 
-        <section id="reklamation" class="chapter">
-          <p class="eyebrow">Kapitel 7</p>
-          <h2>Wenn ein Gast sich beschwert</h2>
-          <p>Bei unserem Rundgang filmen wir die Elektrogeräte, darunter Kühlschrank und Mikrowelle auch von innen. Einmal meldete ein Gast, beide Geräte seien schmutzig gewesen. Auf dem Video war zu sehen, dass sie bei der Freigabe sauber waren. Bei manchen Beschwerden hatte ich den Eindruck, dass es auch um einen Preisnachlass ging. Das Video half mir, meinem Kunden zu zeigen, wie der Zustand der Wohnung zu einem bestimmten Zeitpunkt war.</p>
-          <p>Ein anderes Mal hatte ein Gast recht. Wir hatten den Wasserkocher nicht entkalkt. Innerhalb einer Stunde war ich persönlich vor Ort und kümmerte mich darum. Ich sprach freundlich mit dem Gast und entkalkte den Wasserkocher selbst. Als ich wieder ging, war er zufrieden und überrascht, dass ich so schnell reagiert hatte.</p>
-          <p>Bei der Einsatzplanung achte ich deshalb darauf, dass entweder ich selbst oder jemand aus meinem Team noch Luft hat. Wenn eine Reklamation reinkommt, können wir kurzfristig reagieren, ohne die übrigen Reinigungen verschieben zu müssen.</p>
-        </section>
-      </article>
+          <section class="chapter" id="reklamation">
+            <p class="chapter-no">Kapitel 7</p>
+            <h2>Der Wasserkocher</h2>
+            <p>Ein Gast meldete einmal, dass die Mikrowelle und der Kühlschrank schmutzig gewesen seien. Ich konnte im Video sehen, wie beide Geräte aussahen, als wir die Wohnung freigaben. Beide waren sauber. In solchen Fällen bin ich froh, dass ich dem Kunden das Video zeigen kann und mich nicht allein darauf verlassen muss, woran sich jemand aus meinem Team erinnert. Bei manchen Beschwerden hatte ich den Eindruck, dass der Gast auf einen Preisnachlass hoffte. Was ich konkret zeigen konnte, war der Zustand bei unserer Freigabe.</p>
+            <p>Beim Wasserkocher war es anders. Wir hatten ihn tatsächlich nicht entkalkt. Ein Teil der Küche, den man beim schnellen Drüberschauen leicht übersieht.</p>
+            <p>Innerhalb einer Stunde war ich persönlich dort. Ich sprach ruhig und freundlich mit dem Gast und entkalkte den Wasserkocher selbst. Als ich wieder ging, war er zufrieden. Er war überrascht, dass ich so schnell reagiert hatte. Am Telefon hätte ich ihm erklären können, wie es dazu kam. Vor Ort konnte ich den Wasserkocher sauber machen.</p>
+            <p>Damit ich überhaupt so reagieren kann, plane ich meine Einsätze mit etwas Luft. Entweder halte ich mir selbst Zeit frei, oder jemand aus dem Team kann kurzfristig einspringen. Ein Gästewechsel wartet schließlich nicht, bloß weil in einer anderen Wohnung der Wasserkocher verkalkt ist.</p>
+          </section>
+        </article>
+      </div>
     </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="shell footer-inner">
-      <span>Schreibatelier · Auf eigene Rechnung</span>
-      <a href="#oben">Nach oben ↑</a>
-    </div>
+  <footer>
+    <div class="page footer-inner"><a href="#buecher">← Bücher</a><a href="#oben">Nach oben ↑</a></div>
   </footer>
 </body>
 </html>

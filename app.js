@@ -1,4 +1,4 @@
-const book = document.getElementById("buch");
+const book = document.getElementById("manuskript");
 const progress = document.getElementById("reading-progress");
 const chapters = Array.from(book.querySelectorAll(".chapter"));
 const links = Array.from(document.querySelectorAll(".contents a"));
